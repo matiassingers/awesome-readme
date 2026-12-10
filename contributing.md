@@ -16,7 +16,7 @@ Thank you for your suggestion! Please ensure your pull request adheres to the fo
 - The focus of the description should be the readme rather than the project.
 - Suggested READMEs should be visually appealing and unique.
 
-## Extra Requirements For Tools Pull Requests
+## Extra Requirements For Tool Pull Requests
 
  - The tool is aimed at project READMEs, not profile READMEs.
  - The tool has an established demand, such as having a significant number of repository stars.
